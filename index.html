@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Late Checkout | Sleep in</title>
+<meta name="description" content="A rooms page where a window blind rolls up and the day goes by outside as you scroll.">
+<link rel="icon" href="img/garden.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Late Checkout</a>
+  <nav aria-label="Main"><a href="#make">The window</a><a href="#menu">Rooms</a><a href="#about">Breakfast</a><a href="#find">Keys</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="far"></div>
+  <h1><span><i>Go back</i></span> <span><i>to sleep</i></span></h1>
+  <div class="say"><p>Twelve rooms where nobody knocks before noon. We mean it.</p><a class="btn" href="#menu">See the rooms</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="wal"><div class="win"><div id="skyy"></div><i id="orb"></i><svg viewBox="0 0 400 200" preserveAspectRatio="none"><path d="M0 120Q90 60 190 110T400 70V200H0Z" fill="#8fbf8a"/><path d="M0 160Q120 110 240 150T400 130V200H0Z" fill="#5c9a6e"/></svg><i class="cross"></i><div id="roll"><b></b></div></div><i class="sill"></i><svg class="lampy" viewBox="0 0 120 200"><path d="M60 80V180M30 186H90" stroke="#2b2140" stroke-width="8" stroke-linecap="round"/><path id="shade" d="M36 20H84L104 84H16Z"/></svg><i id="glow"></i><b id="tm">07:00</b></div></div>
+  <div><h2>A very short day</h2><ol id="steps">
+    <li><h3>07:00</h3><p>Somewhere an alarm goes off. Not here.</p></li>
+    <li><h3>11:30</h3><p>One eye open. Then a hand looks for the blind.</p></li>
+    <li><h3>15:00</h3><p>Fine. Up. There is still bread.</p></li>
+    <li><h3>22:00</h3><p>Well, that was a lot. Good night.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Rooms</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Breakfast has no end</h2><p class="rise">We start at seven for the strange people and stop when the last egg is gone, usually around two. Pyjamas are normal. Hats are not.</p><p class="rise">Tell us the night before if you want pancakes. You want pancakes.</p></div>
+  <div class="pic2 rise"><img src="img/lobby.webp" alt="A dining room with a long table and warm lamps" width="1000" height="1000" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/garden.webp" alt="A bedroom with a door open to a garden" width="800" height="559" loading="lazy"></div>
+  <div><h2 class="rise">The key is a real key</h2><p class="rise">Heavy, brass, with a wooden number on it. You cannot lose it in a pocket. Checkout is at two, or when you feel like it, if nobody comes after you.</p><p class="rise"><a class="btn" href="#menu">Choose a room</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(22vw,352px)"><span style="--i:0">S</span><span style="--i:1">n</span><span style="--i:2">o</span><span style="--i:3">o</span><span style="--i:4">z</span><span style="--i:5">e</span></p><div class="wrap foot"><p>Five more minutes.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your nights</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Ask for the room</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
